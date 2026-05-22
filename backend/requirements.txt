@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+chromadb
+sqlite3
+ollama
+python-dotenv
+numpy
+networkx
